@@ -1,6 +1,6 @@
 ##the function defining leap year below is from programiz.com, I have modified it into a function so I can call it anytime I want during the program, and instead of print a message like in the website, I return a variable for February: https://www.programiz.com/python-programming/examples/leap-year ## 
 #Python program to check if year is a leap year or not
-
+#git init
 def leap_year(year):
     return((year % 400 == 0) and (year % 100 == 0)) or ((year % 4 == 0) and (year % 100 !=0))
 ## end copying
